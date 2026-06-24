@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPMPP POLINES — Beranda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Akreditasi institusi highlight card */
+        .institusi-card {
+            background: linear-gradient(135deg, var(--primary), #004a8f);
+            color: var(--white);
+            padding: 36px 40px;
+            border-radius: var(--radius-lg);
+            margin-bottom: 44px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 36px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        .institusi-card img   { height: 110px; filter: drop-shadow(0 0 8px rgba(255,255,255,0.25)); }
+        .institusi-info h2    { font-size: 26px; margin-bottom: 8px; }
+        .institusi-info .grade { font-size:60px; font-weight:800; color:var(--secondary); line-height:1; }
+        .institusi-info p     { color: #b8c8de; font-size: 14px; margin-top: 6px; }
+
+        /* Prodi chart grid */
+        .prodi-grid  { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; }
+        .chart-box {
+            background:var(--white); padding:22px;
+            border-radius:var(--radius-lg); border:1px solid var(--border);
+            text-align:center; transition:box-shadow var(--transition);
+        }
+        .chart-box:hover { box-shadow:var(--shadow-md); }
+        .chart-box img { height:56px; margin:0 auto 12px; }
+        .chart-box p   { font-weight:700; font-size:13px; color:var(--primary); margin-top:10px; }
+        .canvas-wrap   { height:180px; }
+
+        /* Stats strip */
+        .stats-strip {
+            background: var(--primary);
+            padding: 36px 5%;
+        }
+        .stats-grid {
+            max-width:1000px; margin:auto;
+            display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+            gap:20px; text-align:center;
+        }
+        .stat-item h3 { font-size:40px; color:var(--secondary); font-weight:800; }
+        .stat-item p  { color:#b8c8de; font-size:14px; margin-top:4px; }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="header-container">
+        <div class="logo-area">
+            <img src="image/logo_polines.png" alt="Logo Polines">
+            <div class="logo-text"><h1>PPMPP POLINES</h1></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#">Quality ▾
+                    <div class="dropdown">
+                        <a href="ami.html"><i class="fas fa-search-plus fa-fw" style="margin-right:8px"></i>Audit Mutu Internal (AMI)</a>
+                        <a href="rtm.html"><i class="fas fa-users fa-fw" style="margin-right:8px"></i>Rapat Tinjauan Manajemen (RTM)</a>
+                    </div>
+                </a></li>
+                <li><a href="#">Executive Report ▾
+                    <div class="dropdown">
+                        <a href="lakin.html"><i class="fas fa-chart-line fa-fw" style="margin-right:8px"></i>Laporan Kinerja (LAKIN)</a>
+                        <a href="akreditasi.html"><i class="fas fa-award fa-fw" style="margin-right:8px"></i>Akreditasi</a>
+                        <a href="edom.html"><i class="fas fa-chalkboard-teacher fa-fw" style="margin-right:8px"></i>Survei Dosen (EDOM)</a>
+                        <a href="survei_internal.html"><i class="fas fa-building fa-fw" style="margin-right:8px"></i>Survei Layanan Internal</a>
+                        <a href="survei_eksternal.html"><i class="fas fa-handshake fa-fw" style="margin-right:8px"></i>Survei Layanan Eksternal</a>
+                    </div>
+                </a></li>
+                <li><a href="#">Layanan ▾
+                    <div class="dropdown">
+                        <span class="sub-label"><i class="fas fa-building fa-fw"></i>&nbsp;Layanan Internal <i class="fas fa-angle-right"></i></span>
+                        <a href="layanan_bkd.html"><i class="fas fa-file-alt fa-fw" style="margin-right:8px"></i>BKD (Beban Kerja Dosen)</a>
+                        <a href="layanan_serdos.html"><i class="fas fa-certificate fa-fw" style="margin-right:8px"></i>Sertifikasi Dosen (Serdos)</a>
+                        <span class="sub-label" style="margin-top:4px"><i class="fas fa-globe fa-fw"></i>&nbsp;Layanan Eksternal <i class="fas fa-angle-right"></i></span>
+                        <a href="layanan_pekerti.html"><i class="fas fa-graduation-cap fa-fw" style="margin-right:8px"></i>Pelatihan PEKERTI/AA</a>
+                        <a href="layanan_buku.html"><i class="fas fa-book fa-fw" style="margin-right:8px"></i>Penerbitan Buku</a>
+                    </div>
+                </a></li>
+                <li><a href="#">Document ▾
+                    <div class="dropdown">
+                        <a href="dokumen_mutu.html"><i class="fas fa-folder-open fa-fw" style="margin-right:8px"></i>Dokumen Mutu (SPMI)</a>
+                        <a href="pedoman.html"><i class="fas fa-book-open fa-fw" style="margin-right:8px"></i>Pedoman &amp; Panduan</a>
+                    </div>
+                </a></li>
+                <li><a href="hse.html">HSE</a></li>
+                <li><a href="#reach-us">Reach Us</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<div class="hero-banner" style="background-image:linear-gradient(rgba(0,51,102,0.78),rgba(0,51,102,0.78)),url('image/home_banner.jpg')">
+    <h2>Pusat Penjaminan Mutu &amp; Pengembangan Pembelajaran</h2>
+    <p class="badge">PPMPP — Politeknik Negeri Semarang</p>
+</div>
+
+<!-- ===== STATS STRIP ===== -->
+<section class="stats-strip">
+    <div class="stats-grid">
+        <div class="stat-item"><h3>30+</h3><p>Program Studi</p></div>
+        <div class="stat-item"><h3>3</h3><p>Lembaga Akreditasi</p></div>
+        <div class="stat-item"><h3>95%</h3><p>Ketercapaian AMI 2025</p></div>
+        <div class="stat-item"><h3>4</h3><p>Siklus PPEPP Aktif</p></div>
+    </div>
+</section>
+
+<!-- ===== AKREDITASI ===== -->
+<section class="section-pad">
+    <div class="container">
+        <h2 class="section-title">Status Akreditasi Institusi &amp; Program Studi</h2>
+
+        <div class="institusi-card">
+            <img src="image/logo_polines.png" alt="Polines">
+            <div class="institusi-info">
+                <h2>Politeknik Negeri Semarang</h2>
+                <div class="grade">Unggul</div>
+                <p>Akreditasi Institusi — BAN-PT</p>
+            </div>
+        </div>
+
+        <div class="prodi-grid">
+            <div class="chart-box">
+                <img src="image/logo-lam-teknik.png" alt="LAM Teknik">
+                <div class="canvas-wrap"><canvas id="chartTeknik"></canvas></div>
+                <p>LAM Teknik</p>
+            </div>
+            <div class="chart-box">
+                <img src="image/logo-lam-emba.png" alt="LAM EMBA">
+                <div class="canvas-wrap"><canvas id="chartEmba"></canvas></div>
+                <p>LAM EMBA</p>
+            </div>
+            <div class="chart-box">
+                <img src="image/logo-lam-infokom.png" alt="LAM Infokom">
+                <div class="canvas-wrap"><canvas id="chartInfokom"></canvas></div>
+                <p>LAM Infokom</p>
+            </div>
+            <div class="chart-box">
+                <img src="image/logo-ban-pt2.png" alt="BAN-PT">
+                <div class="canvas-wrap"><canvas id="chartBanPT"></canvas></div>
+                <p>BAN-PT</p>
+            </div>
+            <div class="chart-box">
+                <img src="image/logo-iabee.png" alt="IABEE">
+                <div class="canvas-wrap"><canvas id="chartIABEE"></canvas></div>
+                <p>IABEE</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TIMELINE ===== -->
+<section class="section-pad bg-light">
+    <div class="container-narrow">
+        <h2 class="section-title">Timeline Aktivitas Tahunan PPMPP</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">Triwulan I — Jan s.d. Mar</div>
+                <div class="timeline-content">
+                    <h4>Penyusunan &amp; Perencanaan Mutu</h4>
+                    <p>Penyusunan LAKIN, penetapan standar mutu tahunan, dan evaluasi capaian IKU sebelumnya.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Triwulan II — Apr s.d. Jun</div>
+                <div class="timeline-content">
+                    <h4>Survei &amp; Monitoring</h4>
+                    <p>Pelaksanaan EDOM, Survei Layanan Internal/Eksternal, dan pendampingan akreditasi prodi.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Triwulan III — Jul s.d. Sep</div>
+                <div class="timeline-content">
+                    <h4>Audit Mutu Internal (AMI)</h4>
+                    <p>AMI komprehensif ke seluruh jurusan dan unit layanan untuk memastikan kepatuhan terhadap SPMI.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Triwulan IV — Okt s.d. Des</div>
+                <div class="timeline-content">
+                    <h4>Rapat Tinjauan Manajemen (RTM)</h4>
+                    <p>RTM tingkat institusi membahas hasil AMI, temuan, dan rumusan tindak lanjut perbaikan berkelanjutan.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="reach-us">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h3>Tentang PPMPP</h3>
+            <p>Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) bertugas mengawal SPMI guna tercapainya visi dan misi Politeknik Negeri Semarang.</p>
+        </div>
+        <div class="footer-col">
+            <h3>Kontak Kami</h3>
+            <p>📍 Jl. Prof. H. Soedarto, S.H., Tembalang, Semarang 50275</p>
+            <p>📞 (024) 7473417</p>
+            <p>✉️ ppmpp@polines.ac.id</p>
+        </div>
+        <div class="footer-col">
+            <h3>Tautan Penting</h3>
+            <p><a href="https://polines.ac.id" target="_blank">↗ Website Resmi Polines</a></p>
+            <p><a href="#">↗ Sistem Informasi Akademik</a></p>
+            <p><a href="#">↗ Repositori Institusi</a></p>
+            <p><a href="#">↗ SIAKRED (Simulasi Akreditasi)</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) — Politeknik Negeri Semarang
+    </div>
+</footer>
+
+<script>
+const pieOpts = { maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { font: { size: 11 } } } } };
+const colors  = ['#003366','#fdb813','#7f8c8d','#2980b9'];
+
+function makePie(id, labels, data) {
+    new Chart(document.getElementById(id), {
+        type: 'doughnut',
+        data: { labels, datasets: [{ data, backgroundColor: colors.slice(0, data.length), borderWidth: 2 }] },
+        options: pieOpts
+    });
+}
+
+makePie('chartTeknik',  ['Unggul','Baik Sekali','Baik'], [6, 5, 4]);
+makePie('chartEmba',    ['Unggul','Baik Sekali','Baik'], [4, 4, 3]);
+makePie('chartInfokom', ['Unggul','Baik Sekali','Baik'], [3, 3, 2]);
+makePie('chartBanPT',   ['Unggul','Baik Sekali','Baik'], [5, 5, 5]);
+makePie('chartIABEE',   ['Accredited'],                  [2]);
+</script>
+
+</body>
+</html>

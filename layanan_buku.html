@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penerbitan Buku — PPMPP POLINES</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .book-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:24px; }
+        .book-item {
+            background:var(--white); border:1px solid var(--border);
+            border-radius:var(--radius); overflow:hidden;
+            box-shadow:var(--shadow-sm); text-align:center;
+            transition:transform var(--transition);
+        }
+        .book-item:hover { transform:translateY(-6px); box-shadow:var(--shadow-md); }
+        .book-cover {
+            width:100%; height:220px; object-fit:cover;
+            background:#dde3ea;
+            display:flex; align-items:center; justify-content:center;
+            font-size:52px; color:#6b7280;
+            border-bottom:3px solid var(--secondary);
+        }
+        .book-info  { padding:14px 12px; }
+        .book-info h4 { font-size:13px; color:var(--primary); line-height:1.4; margin-bottom:6px; }
+        .book-info p  { font-size:12px; color:var(--text-light); }
+        .book-isbn    { font-size:11px; color:#9ca3af; margin-top:4px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-area">
+            <img src="image/logo_polines.png" alt="Logo Polines">
+            <div class="logo-text"><h1>PPMPP POLINES</h1></div>
+        </div>
+        <nav><ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Quality ▾<div class="dropdown">
+                <a href="ami.html"><i class="fas fa-search-plus fa-fw" style="margin-right:8px"></i>Audit Mutu Internal (AMI)</a>
+                <a href="rtm.html"><i class="fas fa-users fa-fw" style="margin-right:8px"></i>Rapat Tinjauan Manajemen (RTM)</a>
+            </div></a></li>
+            <li><a href="#">Executive Report ▾<div class="dropdown">
+                <a href="lakin.html"><i class="fas fa-chart-line fa-fw" style="margin-right:8px"></i>Laporan Kinerja (LAKIN)</a>
+                <a href="akreditasi.html"><i class="fas fa-award fa-fw" style="margin-right:8px"></i>Akreditasi</a>
+                <a href="edom.html"><i class="fas fa-chalkboard-teacher fa-fw" style="margin-right:8px"></i>Survei Dosen (EDOM)</a>
+                <a href="survei_internal.html"><i class="fas fa-building fa-fw" style="margin-right:8px"></i>Survei Layanan Internal</a>
+                <a href="survei_eksternal.html"><i class="fas fa-handshake fa-fw" style="margin-right:8px"></i>Survei Layanan Eksternal</a>
+            </div></a></li>
+            <li><a href="#" class="active">Layanan ▾<div class="dropdown">
+                <span class="sub-label"><i class="fas fa-building fa-fw"></i>&nbsp;Layanan Internal</span>
+                <a href="layanan_bkd.html"><i class="fas fa-file-alt fa-fw" style="margin-right:8px"></i>BKD (Beban Kerja Dosen)</a>
+                <a href="layanan_serdos.html"><i class="fas fa-certificate fa-fw" style="margin-right:8px"></i>Sertifikasi Dosen (Serdos)</a>
+                <span class="sub-label"><i class="fas fa-globe fa-fw"></i>&nbsp;Layanan Eksternal</span>
+                <a href="layanan_pekerti.html"><i class="fas fa-graduation-cap fa-fw" style="margin-right:8px"></i>Pelatihan PEKERTI/AA</a>
+                <a href="layanan_buku.html" class="active"><i class="fas fa-book fa-fw" style="margin-right:8px"></i>Penerbitan Buku</a>
+            </div></a></li>
+            <li><a href="#">Document ▾<div class="dropdown">
+                <a href="dokumen_mutu.html"><i class="fas fa-folder-open fa-fw" style="margin-right:8px"></i>Dokumen Mutu (SPMI)</a>
+                <a href="pedoman.html"><i class="fas fa-book-open fa-fw" style="margin-right:8px"></i>Pedoman &amp; Panduan</a>
+            </div></a></li>
+            <li><a href="hse.html">HSE</a></li>
+            <li><a href="#reach-us">Reach Us</a></li>
+        </ul></nav>
+    </div>
+</header>
+
+<div class="hero-banner" style="background-image:linear-gradient(rgba(0,51,102,0.78),rgba(0,51,102,0.78)),url('image/buku_banner.jpg')">
+    <h2>Penerbitan Buku Ajar</h2>
+    <p class="badge">Layanan Eksternal — PPMPP POLINES</p>
+</div>
+
+<section class="section-pad">
+    <div class="container-narrow">
+        <h2 class="section-title">Tentang Layanan Penerbitan</h2>
+
+        <div class="narrative-box">
+            PPMPP POLINES memfasilitasi penerbitan <strong>buku ajar</strong>, <strong>modul perkuliahan</strong>, dan <strong>buku referensi</strong> karya dosen POLINES maupun dosen dari perguruan tinggi lain. Layanan ini mencakup review naskah, pengurusan ISBN, layout dan desain, cetak, serta distribusi. Penerbitan buku berkontribusi pada kenaikan angka kredit dosen sesuai Permenpan RB No. 1 Tahun 2023 dan memperkuat portofolio akreditasi program studi.
+        </div>
+
+        <div class="service-info-grid">
+            <div class="info-card">
+                <div class="icon-wrap"><i class="fas fa-book-open"></i></div>
+                <h4>Jenis Publikasi</h4>
+                <p>Buku Ajar, Buku Referensi, Modul Praktikum, Diktat Kuliah, dan Monograf Penelitian.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrap"><i class="fas fa-barcode"></i></div>
+                <h4>ISBN &amp; ISSN</h4>
+                <p>PPMPP membantu pengurusan ISBN (cetak &amp; digital) melalui Perpustakaan Nasional RI.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrap"><i class="fas fa-pencil-ruler"></i></div>
+                <h4>Layout &amp; Desain</h4>
+                <p>Tim PPMPP menyediakan layanan layout profesional sesuai standar penerbitan perguruan tinggi.</p>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrap"><i class="fas fa-print"></i></div>
+                <h4>Percetakan</h4>
+                <p>Minimal cetak 50 eksemplar. Tersedia pilihan cetak offset dan print-on-demand (PoD).</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top:60px">Alur Penerbitan Naskah</h2>
+        <div class="flow-steps">
+            <div class="flow-step">
+                <div class="flow-step-num">1</div>
+                <div class="flow-step-body">
+                    <h5>Pengajuan Naskah</h5>
+                    <p>Penulis mengajukan naskah lengkap (minimal 70% jadi) dalam format Word ke PPMPP beserta formulir pengajuan penerbitan.</p>
+                </div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-step-num">2</div>
+                <div class="flow-step-body">
+                    <h5>Review Naskah</h5>
+                    <p>Tim reviewer PPMPP melakukan penilaian kelayakan konten, originalitas (cek plagiarisme), dan kelengkapan akademik naskah. Estimasi 7–14 hari kerja.</p>
+                </div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-step-num">3</div>
+                <div class="flow-step-body">
+                    <h5>Revisi &amp; Finalisasi</h5>
+                    <p>Penulis melakukan revisi berdasarkan catatan reviewer. Naskah final diserahkan kembali dalam format yang ditentukan.</p>
+                </div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-step-num">4</div>
+                <div class="flow-step-body">
+                    <h5>Layout, Desain &amp; Pengurusan ISBN</h5>
+                    <p>Tim PPMPP mengerjakan layout naskah, desain sampul, dan mengurus nomor ISBN ke Perpusnas RI.</p>
+                </div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-step-num">5</div>
+                <div class="flow-step-body">
+                    <h5>Proofreading Final</h5>
+                    <p>Galley proof diserahkan kepada penulis untuk persetujuan akhir sebelum masuk proses cetak.</p>
+                </div>
+            </div>
+            <div class="flow-step">
+                <div class="flow-step-num">6</div>
+                <div class="flow-step-body">
+                    <h5>Cetak &amp; Distribusi</h5>
+                    <p>Buku dicetak dan didistribusikan. PPMPP menyimpan arsip PDF dan mengunggah ke repositori digital POLINES.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KATALOG BUKU -->
+<section class="section-pad bg-light">
+    <div class="container">
+        <h2 class="section-title">Katalog Buku Terbitan PPMPP</h2>
+        <p class="text-center" style="color:var(--text-light);margin-bottom:36px;">Kumpulan buku ajar dan referensi yang diterbitkan oleh PPMPP Politeknik Negeri Semarang.</p>
+        <div class="book-grid">
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Dasar-Dasar Internet of Things</h4>
+                    <p>Buku Ajar · 2024</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Teknik Pengukuran &amp; Instrumentasi</h4>
+                    <p>Buku Referensi · 2023</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Manajemen Keuangan Vokasi</h4>
+                    <p>Buku Ajar · 2024</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Algoritma Pemrograman Terstruktur</h4>
+                    <p>Diktat Kuliah · 2023</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Penjaminan Mutu Pendidikan Tinggi</h4>
+                    <p>Monograf · 2025</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+            <div class="book-item">
+                <div class="cover"><i class="fas fa-book"></i></div>
+                <div class="book-info">
+                    <h4>Jaringan Komputer &amp; Keamanan Data</h4>
+                    <p>Buku Ajar · 2025</p>
+                    <p class="book-isbn">ISBN: 978-602-xxxxx-x-x</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-pad">
+    <div class="container">
+        <h2 class="section-title">Formulir &amp; Panduan Penerbitan</h2>
+        <div class="report-grid">
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#003366;background:#e8f0fe;">
+                    <i class="fas fa-file-word"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Formulir Pengajuan</h3>
+                    <p>Formulir pengajuan naskah untuk penerbitan buku ajar/referensi PPMPP POLINES.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Unduh Formulir</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#003366;background:#e8f0fe;">
+                    <i class="fas fa-file-pdf"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Panduan Penulisan</h3>
+                    <p>Pedoman penulisan dan format naskah buku ajar/referensi standar PPMPP POLINES.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Unduh Panduan</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#003366;background:#e8f0fe;">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <div class="card-body">
+                    <h3>Informasi Biaya</h3>
+                    <p>Rincian biaya layout, ISBN, cetak, dan distribusi untuk penerbitan tahun berjalan.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Lihat Informasi</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="reach-us">
+    <div class="footer-grid">
+        <div class="footer-col"><h3>Tentang PPMPP</h3><p>Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) bertugas mengawal SPMI guna tercapainya visi dan misi Politeknik Negeri Semarang.</p></div>
+        <div class="footer-col"><h3>Kontak Kami</h3><p>📍 Jl. Prof. H. Soedarto, S.H., Tembalang, Semarang 50275</p><p>📞 (024) 7473417</p><p>✉️ ppmpp@polines.ac.id</p></div>
+        <div class="footer-col"><h3>Tautan Penting</h3><p><a href="https://polines.ac.id" target="_blank">↗ Website Resmi Polines</a></p><p><a href="#">↗ Sistem Informasi Akademik</a></p><p><a href="#">↗ Repositori Institusi</a></p></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) — Politeknik Negeri Semarang</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Mutu Internal — PPMPP POLINES</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-wrapper { position:relative; height:340px; max-width:800px; margin:0 auto; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-area">
+            <img src="image/logo_polines.png" alt="Logo Polines">
+            <div class="logo-text"><h1>PPMPP POLINES</h1></div>
+        </div>
+        <nav><ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#" class="active">Quality ▾<div class="dropdown">
+                <a href="ami.html" class="active"><i class="fas fa-search-plus fa-fw" style="margin-right:8px"></i>Audit Mutu Internal (AMI)</a>
+                <a href="rtm.html"><i class="fas fa-users fa-fw" style="margin-right:8px"></i>Rapat Tinjauan Manajemen (RTM)</a>
+            </div></a></li>
+            <li><a href="#">Executive Report ▾<div class="dropdown">
+                <a href="lakin.html"><i class="fas fa-chart-line fa-fw" style="margin-right:8px"></i>Laporan Kinerja (LAKIN)</a>
+                <a href="akreditasi.html"><i class="fas fa-award fa-fw" style="margin-right:8px"></i>Akreditasi</a>
+                <a href="edom.html"><i class="fas fa-chalkboard-teacher fa-fw" style="margin-right:8px"></i>Survei Dosen (EDOM)</a>
+                <a href="survei_internal.html"><i class="fas fa-building fa-fw" style="margin-right:8px"></i>Survei Layanan Internal</a>
+                <a href="survei_eksternal.html"><i class="fas fa-handshake fa-fw" style="margin-right:8px"></i>Survei Layanan Eksternal</a>
+            </div></a></li>
+            <li><a href="#">Layanan ▾<div class="dropdown">
+                <span class="sub-label"><i class="fas fa-building fa-fw"></i>&nbsp;Layanan Internal</span>
+                <a href="layanan_bkd.html"><i class="fas fa-file-alt fa-fw" style="margin-right:8px"></i>BKD (Beban Kerja Dosen)</a>
+                <a href="layanan_serdos.html"><i class="fas fa-certificate fa-fw" style="margin-right:8px"></i>Sertifikasi Dosen (Serdos)</a>
+                <span class="sub-label"><i class="fas fa-globe fa-fw"></i>&nbsp;Layanan Eksternal</span>
+                <a href="layanan_pekerti.html"><i class="fas fa-graduation-cap fa-fw" style="margin-right:8px"></i>Pelatihan PEKERTI/AA</a>
+                <a href="layanan_buku.html"><i class="fas fa-book fa-fw" style="margin-right:8px"></i>Penerbitan Buku</a>
+            </div></a></li>
+            <li><a href="#">Document ▾<div class="dropdown">
+                <a href="dokumen_mutu.html"><i class="fas fa-folder-open fa-fw" style="margin-right:8px"></i>Dokumen Mutu (SPMI)</a>
+                <a href="pedoman.html"><i class="fas fa-book-open fa-fw" style="margin-right:8px"></i>Pedoman &amp; Panduan</a>
+            </div></a></li>
+            <li><a href="hse.html">HSE</a></li>
+            <li><a href="#reach-us">Reach Us</a></li>
+        </ul></nav>
+    </div>
+</header>
+
+<div class="hero-banner" style="background-image:linear-gradient(rgba(0,51,102,0.78),rgba(0,51,102,0.78)),url('image/ami_banner.webp')">
+    <h2>Audit Mutu Internal</h2>
+    <p class="badge">Siklus Penjaminan Mutu Berkelanjutan</p>
+</div>
+
+<!-- NARASI + FASE -->
+<section class="section-pad">
+    <div class="container-narrow">
+        <h2 class="section-title">Tentang &amp; Alur AMI</h2>
+
+        <div class="narrative-box">
+            <strong>Audit Mutu Internal (AMI)</strong> adalah mekanisme evaluasi sistematis yang dilaksanakan oleh PPMPP untuk menilai kepatuhan dan efektivitas implementasi <strong>Sistem Penjaminan Mutu Internal (SPMI)</strong> di seluruh unit di lingkungan Politeknik Negeri Semarang. AMI dilaksanakan secara periodik setiap tahun akademik, mencakup aspek Standar Pendidikan, Penelitian, dan Pengabdian kepada Masyarakat sesuai Permendikbudristek No. 53 Tahun 2023.
+        </div>
+
+        <div class="phase-grid">
+            <div class="phase-card">
+                <div class="phase-header"><i class="fas fa-clipboard-list" style="margin-right:8px"></i>Fase I — Persiapan</div>
+                <div class="phase-body">
+                    <ul class="phase-list">
+                        <li><span class="step-badge">1</span>Penyusunan Instrumen Audit<span class="step-actor">Oleh: PPMPP</span></li>
+                        <li><span class="step-badge">2</span>Calling for Auditor &amp; Observer<span class="step-actor">Oleh: PPMPP</span></li>
+                        <li><span class="step-badge">3</span>Sosialisasi Instrumen<span class="step-actor">Oleh: PPMPP</span></li>
+                        <li><span class="step-badge">4</span>Training &amp; Refreshment Auditor<span class="step-actor">Oleh: PPMPP</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="phase-card">
+                <div class="phase-header"><i class="fas fa-search" style="margin-right:8px"></i>Fase II — Pelaksanaan</div>
+                <div class="phase-body">
+                    <ul class="phase-list">
+                        <li><span class="step-badge">5</span>Refreshment Data<span class="step-actor">Oleh: Auditee</span></li>
+                        <li><span class="step-badge">6</span>Desk Evaluation<span class="step-actor">Oleh: Auditor</span></li>
+                        <li><span class="step-badge">7</span>Visitasi Lapangan<span class="step-actor">Oleh: Auditor &amp; Observer</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="phase-card">
+                <div class="phase-header"><i class="fas fa-file-alt" style="margin-right:8px"></i>Fase III — Pelaporan</div>
+                <div class="phase-body">
+                    <ul class="phase-list">
+                        <li><span class="step-badge">8</span>Laporan Internal Audit<span class="step-actor">Auditor, Auditee &amp; Observer</span></li>
+                        <li><span class="step-badge">9</span>Penyusunan Rekomendasi<span class="step-actor">Oleh: Auditor &amp; PPMPP</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="phase-card">
+                <div class="phase-header"><i class="fas fa-redo-alt" style="margin-right:8px"></i>Fase IV — Tindak Lanjut</div>
+                <div class="phase-body">
+                    <ul class="phase-list">
+                        <li><span class="step-badge">10</span>Perbaikan Berkelanjutan<span class="step-actor">Oleh: Auditee</span></li>
+                        <li><span class="step-badge">11</span>Tindak Lanjut Evaluasi<span class="step-actor">Oleh: Auditor &amp; PPMPP</span></li>
+                        <li><span class="step-badge">12</span>Tinjauan Manajemen (RTM)<span class="step-actor">Oleh: PPMPP &amp; Manajemen</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ARSIP LAPORAN -->
+<section class="section-pad bg-light">
+    <div class="container">
+        <h2 class="section-title">Arsip Laporan AMI</h2>
+        <div class="report-grid">
+            <div class="report-card">
+                <img src="image/cover-ami-2023.jpg" alt="Cover AMI 2023" class="cover">
+                <div class="card-body">
+                    <h3>Laporan AMI 2023</h3>
+                    <p>Dokumen hasil temuan, evaluasi, dan rekomendasi Audit Mutu Internal tahun anggaran 2023.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-file-pdf" style="margin-right:6px"></i>Unduh / Lihat</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <img src="image/cover-ami-2024.jpg" alt="Cover AMI 2024" class="cover">
+                <div class="card-body">
+                    <h3>Laporan AMI 2024</h3>
+                    <p>Dokumen hasil temuan, evaluasi, dan rekomendasi Audit Mutu Internal tahun anggaran 2024.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-file-pdf" style="margin-right:6px"></i>Unduh / Lihat</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <img src="image/cover-ami-2025.jpg" alt="Cover AMI 2025" class="cover">
+                <div class="card-body">
+                    <h3>Laporan AMI 2025</h3>
+                    <p>Dokumen hasil temuan, evaluasi, dan rekomendasi Audit Mutu Internal tahun anggaran 2025.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-file-pdf" style="margin-right:6px"></i>Unduh / Lihat</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CHART KETERCAPAIAN -->
+<section class="section-pad">
+    <div class="container-narrow">
+        <h2 class="section-title">Ketercapaian Indikator Mutu</h2>
+        <p class="text-center" style="color:var(--text-light);margin-bottom:30px;">Persentase ketercapaian SN-Dikti dan Standar Internal Polines berdasarkan hasil AMI.</p>
+        <div class="chart-wrapper">
+            <canvas id="barChartAmi"></canvas>
+        </div>
+    </div>
+</section>
+
+<footer id="reach-us">
+    <div class="footer-grid">
+        <div class="footer-col"><h3>Tentang PPMPP</h3><p>Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) bertugas mengawal SPMI guna tercapainya visi dan misi Politeknik Negeri Semarang.</p></div>
+        <div class="footer-col"><h3>Kontak Kami</h3><p>📍 Jl. Prof. H. Soedarto, S.H., Tembalang, Semarang 50275</p><p>📞 (024) 7473417</p><p>✉️ ppmpp@polines.ac.id</p></div>
+        <div class="footer-col"><h3>Tautan Penting</h3><p><a href="https://polines.ac.id" target="_blank">↗ Website Resmi Polines</a></p><p><a href="#">↗ Sistem Informasi Akademik</a></p><p><a href="#">↗ Repositori Institusi</a></p></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) — Politeknik Negeri Semarang</div>
+</footer>
+
+<script>
+new Chart(document.getElementById('barChartAmi'), {
+    type: 'bar',
+    data: {
+        labels: ['2023', '2024', '2025'],
+        datasets: [
+            { label: 'Standar Pendidikan (%)',  data: [78, 85, 92], backgroundColor: '#003366', borderRadius: 5 },
+            { label: 'Standar Penelitian (%)',  data: [70, 78, 88], backgroundColor: '#fdb813', borderRadius: 5 },
+            { label: 'Standar Pengabdian (%)', data: [72, 80, 85], backgroundColor: '#4b5563', borderRadius: 5 }
+        ]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+            legend: { position: 'top' },
+            tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': ' + ctx.parsed.y + '%' } }
+        },
+        scales: {
+            y: { beginAtZero: true, max: 100, title: { display: true, text: 'Ketercapaian (%)' } }
+        }
+    }
+});
+</script>
+</body>
+</html>

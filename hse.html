@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSE — PPMPP POLINES</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hse-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; }
+        .hse-card {
+            border-radius:var(--radius-lg); overflow:hidden;
+            box-shadow:var(--shadow-sm); border:1px solid var(--border);
+            transition:transform var(--transition), box-shadow var(--transition);
+        }
+        .hse-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+        .hse-card-header {
+            padding:24px 20px 20px;
+            display:flex; align-items:center; gap:16px;
+        }
+        .hse-icon { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:22px; color:var(--white); flex-shrink:0; }
+        .hse-card-header h3 { font-size:18px; color:var(--primary); }
+        .hse-card-body { padding:0 20px 24px; font-size:14px; color:var(--text-light); line-height:1.7; }
+        .hse-card-body ul { padding-left:18px; margin-top:8px; }
+        .hse-card-body li { margin-bottom:6px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-area">
+            <img src="image/logo_polines.png" alt="Logo Polines">
+            <div class="logo-text"><h1>PPMPP POLINES</h1></div>
+        </div>
+        <nav><ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#">Quality ▾<div class="dropdown">
+                <a href="ami.html"><i class="fas fa-search-plus fa-fw" style="margin-right:8px"></i>Audit Mutu Internal (AMI)</a>
+                <a href="rtm.html"><i class="fas fa-users fa-fw" style="margin-right:8px"></i>Rapat Tinjauan Manajemen (RTM)</a>
+            </div></a></li>
+            <li><a href="#">Executive Report ▾<div class="dropdown">
+                <a href="lakin.html"><i class="fas fa-chart-line fa-fw" style="margin-right:8px"></i>Laporan Kinerja (LAKIN)</a>
+                <a href="akreditasi.html"><i class="fas fa-award fa-fw" style="margin-right:8px"></i>Akreditasi</a>
+                <a href="edom.html"><i class="fas fa-chalkboard-teacher fa-fw" style="margin-right:8px"></i>Survei Dosen (EDOM)</a>
+                <a href="survei_internal.html"><i class="fas fa-building fa-fw" style="margin-right:8px"></i>Survei Layanan Internal</a>
+                <a href="survei_eksternal.html"><i class="fas fa-handshake fa-fw" style="margin-right:8px"></i>Survei Layanan Eksternal</a>
+            </div></a></li>
+            <li><a href="#">Layanan ▾<div class="dropdown">
+                <span class="sub-label"><i class="fas fa-building fa-fw"></i>&nbsp;Layanan Internal</span>
+                <a href="layanan_bkd.html"><i class="fas fa-file-alt fa-fw" style="margin-right:8px"></i>BKD (Beban Kerja Dosen)</a>
+                <a href="layanan_serdos.html"><i class="fas fa-certificate fa-fw" style="margin-right:8px"></i>Sertifikasi Dosen (Serdos)</a>
+                <span class="sub-label"><i class="fas fa-globe fa-fw"></i>&nbsp;Layanan Eksternal</span>
+                <a href="layanan_pekerti.html"><i class="fas fa-graduation-cap fa-fw" style="margin-right:8px"></i>Pelatihan PEKERTI/AA</a>
+                <a href="layanan_buku.html"><i class="fas fa-book fa-fw" style="margin-right:8px"></i>Penerbitan Buku</a>
+            </div></a></li>
+            <li><a href="#">Document ▾<div class="dropdown">
+                <a href="dokumen_mutu.html"><i class="fas fa-folder-open fa-fw" style="margin-right:8px"></i>Dokumen Mutu (SPMI)</a>
+                <a href="pedoman.html"><i class="fas fa-book-open fa-fw" style="margin-right:8px"></i>Pedoman &amp; Panduan</a>
+            </div></a></li>
+            <li><a href="hse.html" class="active">HSE</a></li>
+            <li><a href="#reach-us">Reach Us</a></li>
+        </ul></nav>
+    </div>
+</header>
+
+<div class="hero-banner" style="background-image:linear-gradient(rgba(0,51,102,0.78),rgba(0,51,102,0.78)),url('image/hse_banner.jpg')">
+    <h2>Health, Safety &amp; Environment</h2>
+    <p class="badge">Keselamatan, Kesehatan Kerja &amp; Lingkungan — POLINES</p>
+</div>
+
+<section class="section-pad">
+    <div class="container-narrow">
+        <h2 class="section-title">Tentang HSE di POLINES</h2>
+        <div class="narrative-box">
+            Implementasi <strong>Kesehatan, Keselamatan Kerja, dan Lingkungan (K3L / HSE)</strong> di Politeknik Negeri Semarang merupakan bagian integral dari Sistem Penjaminan Mutu Internal. PPMPP mengoordinasikan kebijakan HSE sebagai standar mutu non-akademik, memastikan seluruh sivitas akademika bekerja dalam lingkungan yang aman, sehat, dan ramah lingkungan sesuai PP No. 50 Tahun 2012 tentang SMK3.
+        </div>
+    </div>
+</section>
+
+<section class="section-pad bg-light">
+    <div class="container">
+        <h2 class="section-title">Pilar HSE POLINES</h2>
+        <div class="hse-cards">
+            <div class="hse-card" style="background:var(--white)">
+                <div class="hse-card-header">
+                    <div class="hse-icon" style="background:#dc2626"><i class="fas fa-first-aid"></i></div>
+                    <h3>Keselamatan Kerja</h3>
+                </div>
+                <div class="hse-card-body">
+                    Memastikan keselamatan di area laboratorium, bengkel, dan fasilitas kampus.
+                    <ul>
+                        <li>Standar penggunaan APD di Lab</li>
+                        <li>Prosedur kerja aman (SOP Lab)</li>
+                        <li>Inspeksi berkala peralatan K3</li>
+                        <li>Simulasi tanggap darurat/evakuasi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hse-card" style="background:var(--white)">
+                <div class="hse-card-header">
+                    <div class="hse-icon" style="background:#16a34a"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Kesehatan Kerja</h3>
+                </div>
+                <div class="hse-card-body">
+                    Program kesehatan bagi seluruh civitas akademika POLINES.
+                    <ul>
+                        <li>Medical check-up berkala dosen/tendik</li>
+                        <li>Klinik kesehatan kampus</li>
+                        <li>Program ergonomi dan antistres</li>
+                        <li>Edukasi kesehatan kerja</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hse-card" style="background:var(--white)">
+                <div class="hse-card-header">
+                    <div class="hse-icon" style="background:#0891b2"><i class="fas fa-leaf"></i></div>
+                    <h3>Lingkungan Hidup</h3>
+                </div>
+                <div class="hse-card-body">
+                    Program pengelolaan lingkungan kampus yang berkelanjutan (green campus).
+                    <ul>
+                        <li>Pengelolaan limbah Lab (B3 &amp; non-B3)</li>
+                        <li>Efisiensi energi &amp; air</li>
+                        <li>Program penghijauan kampus</li>
+                        <li>Pengurangan sampah plastik</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hse-card" style="background:var(--white)">
+                <div class="hse-card-header">
+                    <div class="hse-icon" style="background:#7c3aed"><i class="fas fa-fire-extinguisher"></i></div>
+                    <h3>Tanggap Darurat</h3>
+                </div>
+                <div class="hse-card-body">
+                    Kesiapsiagaan institusi menghadapi kondisi darurat di lingkungan kampus.
+                    <ul>
+                        <li>Tim K3 dan Petugas APAR tersertifikasi</li>
+                        <li>Jalur evakuasi &amp; titik kumpul</li>
+                        <li>Prosedur penanganan kebakaran</li>
+                        <li>Koordinasi dengan Damkar Semarang</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-pad">
+    <div class="container">
+        <h2 class="section-title">Dokumen &amp; Regulasi HSE</h2>
+        <div class="report-grid">
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#dc2626;background:#fef2f2;"><i class="fas fa-hard-hat"></i></div>
+                <div class="card-body">
+                    <h3>Kebijakan K3L</h3>
+                    <p>Kebijakan Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup Politeknik Negeri Semarang.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Unduh Kebijakan</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#16a34a;background:#f0fdf4;"><i class="fas fa-clipboard-list"></i></div>
+                <div class="card-body">
+                    <h3>SOP Lab &amp; Bengkel</h3>
+                    <p>Standar Operasional Prosedur keselamatan kerja di laboratorium dan bengkel POLINES.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Unduh SOP</a>
+                </div>
+            </div>
+            <div class="report-card">
+                <div class="cover" style="display:flex;align-items:center;justify-content:center;font-size:64px;color:#0891b2;background:#f0f9ff;"><i class="fas fa-recycle"></i></div>
+                <div class="card-body">
+                    <h3>Panduan Pengelolaan Limbah</h3>
+                    <p>Pedoman pengelolaan limbah B3 dan non-B3 dari kegiatan laboratorium dan bengkel.</p>
+                    <a href="#" class="btn btn-primary"><i class="fas fa-download" style="margin-right:6px"></i>Unduh Panduan</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="reach-us">
+    <div class="footer-grid">
+        <div class="footer-col"><h3>Tentang PPMPP</h3><p>Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) bertugas mengawal SPMI guna tercapainya visi dan misi Politeknik Negeri Semarang.</p></div>
+        <div class="footer-col"><h3>Kontak Kami</h3><p>📍 Jl. Prof. H. Soedarto, S.H., Tembalang, Semarang 50275</p><p>📞 (024) 7473417</p><p>✉️ ppmpp@polines.ac.id</p></div>
+        <div class="footer-col"><h3>Tautan Penting</h3><p><a href="https://polines.ac.id" target="_blank">↗ Website Resmi Polines</a></p><p><a href="#">↗ Sistem Informasi Akademik</a></p><p><a href="#">↗ Repositori Institusi</a></p></div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Pusat Penjaminan Mutu dan Pengembangan Pembelajaran (PPMPP) — Politeknik Negeri Semarang</div>
+</footer>
+</body>
+</html>
